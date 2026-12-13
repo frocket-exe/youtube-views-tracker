@@ -1,24 +1,24 @@
 {
-    "totalViews": 20951,
+    "totalViews": 20952,
     "videoCount": 2,
-    "timestamp": 1797177163,
+    "timestamp": 1797177614,
     "calcVPS": 0.0008,
     "vpsHistory": [
-        0.0008,
         0.0008,
         0.0008,
         0.0008,
         0.0025,
         0.0008,
         0.0008,
-        0.0017
+        0.0017,
+        0.0022
     ],
     "videos": [
         {
             "url": "UCxkB463e9Y",
             "creator": "Evie",
             "channelID": "UCWfQvqxxqhZF6BqgQdQoKvg",
-            "views": "13780"
+            "views": "13781"
         },
         {
             "url": "yG21Hz-2p14",
