@@ -1,17 +1,17 @@
 {
-    "totalViews": 17200272,
+    "totalViews": 17200310,
     "videoCount": 45,
-    "timestamp": 1797711617,
+    "timestamp": 1797712818,
     "calcVPS": 0.0125,
     "vpsHistory": [
-        0.0292,
         0.0239,
         0.0362,
         0.03,
         0.0125,
         0.0117,
         0.0259,
-        0.0576
+        0.0576,
+        0.0316
     ],
     "videos": [
         {
@@ -60,7 +60,7 @@
             "url": "qbUdeDP0eyY",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "74096"
+            "views": "74108"
         },
         {
             "url": "osjLJ5mLb9w",
@@ -120,13 +120,13 @@
             "url": "oSzy0ORsFQk",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "99648"
+            "views": "99662"
         },
         {
             "url": "93StOcmCQSs",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "228908"
+            "views": "228911"
         },
         {
             "url": "wlDtZm0Fdrc",
@@ -150,19 +150,19 @@
             "url": "L35vF2ykB48",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "339723"
+            "views": "339727"
         },
         {
             "url": "TlkUcEZ0lQ0",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "322608"
+            "views": "322609"
         },
         {
             "url": "9NzHoTKdjRk",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "224189"
+            "views": "224192"
         },
         {
             "url": "ogMlNsdPl3k",
@@ -210,7 +210,7 @@
             "url": "Qac77IktH8c",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "513136"
+            "views": "513137"
         },
         {
             "url": "obLlB8T-P-g",
