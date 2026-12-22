@@ -1,30 +1,30 @@
 {
-    "totalViews": 20991,
+    "totalViews": 20993,
     "videoCount": 2,
-    "timestamp": 1797961230,
+    "timestamp": 1797962436,
     "calcVPS": 0.0008,
     "vpsHistory": [
-        0.0008,
         0.008,
         0.0008,
         0.0008,
         0.0008,
         0.0008,
         0.0008,
-        0.0008
+        0.0008,
+        0.0017
     ],
     "videos": [
         {
             "url": "UCxkB463e9Y",
             "creator": "Evie",
             "channelID": "UCWfQvqxxqhZF6BqgQdQoKvg",
-            "views": "13803"
+            "views": "13804"
         },
         {
             "url": "yG21Hz-2p14",
             "creator": "Evie",
             "channelID": "UCWfQvqxxqhZF6BqgQdQoKvg",
-            "views": "7188"
+            "views": "7189"
         }
     ]
 }
