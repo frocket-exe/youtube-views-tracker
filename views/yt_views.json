@@ -1,17 +1,17 @@
 {
-    "totalViews": 17213214,
+    "totalViews": 17213264,
     "videoCount": 45,
-    "timestamp": 1798056021,
-    "calcVPS": 0.0141,
+    "timestamp": 1798057220,
+    "calcVPS": 0.0259,
     "vpsHistory": [
-        0.0008,
         0.028,
         0.0684,
         0.0141,
         0.0275,
         0.0733,
         0.0259,
-        0.0458
+        0.0458,
+        0.0417
     ],
     "videos": [
         {
@@ -48,7 +48,7 @@
             "url": "0iho_26FirA",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "71956"
+            "views": "71967"
         },
         {
             "url": "p8NnN90GIZo",
@@ -84,13 +84,13 @@
             "url": "sgTtcVxWjk4",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "196362"
+            "views": "196381"
         },
         {
             "url": "OSwKvP7TM4g",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "110005"
+            "views": "110007"
         },
         {
             "url": "D1I-9fh8ytw",
@@ -156,7 +156,7 @@
             "url": "TlkUcEZ0lQ0",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "322781"
+            "views": "322784"
         },
         {
             "url": "9NzHoTKdjRk",
@@ -168,7 +168,7 @@
             "url": "ogMlNsdPl3k",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "133191"
+            "views": "133204"
         },
         {
             "url": "3B8cYnMr30o",
@@ -240,13 +240,13 @@
             "url": "KkduV8zjyRw",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "418274"
+            "views": "418275"
         },
         {
             "url": "vpLxfa4hSzI",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "499399"
+            "views": "499400"
         },
         {
             "url": "m1K4iORD0fo",
