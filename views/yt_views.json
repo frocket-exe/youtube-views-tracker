@@ -1,17 +1,17 @@
 {
-    "totalViews": 17213971,
+    "totalViews": 17213984,
     "videoCount": 45,
-    "timestamp": 1798075215,
-    "calcVPS": 0.0259,
+    "timestamp": 1798076417,
+    "calcVPS": 0.011,
     "vpsHistory": [
-        0.0594,
         0.0259,
         0.0282,
         0.0267,
         0.071,
         0.0641,
         0.038,
-        0.011
+        0.011,
+        0.0108
     ],
     "videos": [
         {
@@ -108,7 +108,7 @@
             "url": "RAiB15AJ20E",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "198505"
+            "views": "198518"
         },
         {
             "url": "QCsMlwhvGS0",
