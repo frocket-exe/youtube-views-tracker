@@ -1,30 +1,30 @@
 {
-    "totalViews": 17226607,
+    "totalViews": 17226669,
     "videoCount": 45,
-    "timestamp": 1798407630,
+    "timestamp": 1798408818,
     "calcVPS": 0.0298,
     "vpsHistory": [
-        0.0811,
         0.0161,
         0.0441,
         0.0451,
         0.0834,
         0.0574,
         0.0508,
-        0.0298
+        0.0298,
+        0.0522
     ],
     "videos": [
         {
             "url": "Lv966azdfyw",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "348524"
+            "views": "348543"
         },
         {
             "url": "JkHaIFB3hxM",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "96886"
+            "views": "96899"
         },
         {
             "url": "eh7zaQ0es-A",
@@ -168,7 +168,7 @@
             "url": "ogMlNsdPl3k",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "133286"
+            "views": "133293"
         },
         {
             "url": "3B8cYnMr30o",
@@ -186,13 +186,13 @@
             "url": "MWaHmBId8Mo",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "1001254"
+            "views": "1001265"
         },
         {
             "url": "PbzakVKZl9I",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "1980747"
+            "views": "1980754"
         },
         {
             "url": "pKXJ77QOtoU",
@@ -210,13 +210,13 @@
             "url": "Qac77IktH8c",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "513282"
+            "views": "513284"
         },
         {
             "url": "obLlB8T-P-g",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "1087580"
+            "views": "1087583"
         },
         {
             "url": "-HPdXHZsXnY",
