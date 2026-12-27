@@ -1,17 +1,17 @@
 {
-    "totalViews": 17226287,
+    "totalViews": 17226341,
     "videoCount": 45,
-    "timestamp": 1798401622,
-    "calcVPS": 0.0082,
+    "timestamp": 1798402819,
+    "calcVPS": 0.0161,
     "vpsHistory": [
-        0.0082,
         0.0608,
         0.0033,
         0.0409,
         0.0407,
         0.0811,
         0.0161,
-        0.0441
+        0.0441,
+        0.0451
     ],
     "videos": [
         {
@@ -24,7 +24,7 @@
             "url": "JkHaIFB3hxM",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "96853"
+            "views": "96886"
         },
         {
             "url": "eh7zaQ0es-A",
@@ -36,13 +36,13 @@
             "url": "w6pCMSnfFh0",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "95440"
+            "views": "95444"
         },
         {
             "url": "VvBkUNQLnYw",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "82967"
+            "views": "82973"
         },
         {
             "url": "0iho_26FirA",
@@ -132,7 +132,7 @@
             "url": "wlDtZm0Fdrc",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "191692"
+            "views": "191693"
         },
         {
             "url": "G_K2t3Ccodc",
@@ -144,7 +144,7 @@
             "url": "fbduRJV0d3E",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "138671"
+            "views": "138672"
         },
         {
             "url": "L35vF2ykB48",
@@ -222,7 +222,7 @@
             "url": "-HPdXHZsXnY",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "446822"
+            "views": "446825"
         },
         {
             "url": "AKyYpM5PeVc",
@@ -234,7 +234,7 @@
             "url": "aDZPEjUE4YA",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "447216"
+            "views": "447222"
         },
         {
             "url": "KkduV8zjyRw",
