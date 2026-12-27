@@ -1,24 +1,24 @@
 {
-    "totalViews": 17223313,
+    "totalViews": 17223328,
     "videoCount": 45,
-    "timestamp": 1798332032,
+    "timestamp": 1798333218,
     "calcVPS": 0.0075,
     "vpsHistory": [
-        0.2052,
         0.0221,
         0.0355,
         0.0075,
         0.1015,
         0.0177,
         0.0625,
-        0.0066
+        0.0066,
+        0.0126
     ],
     "videos": [
         {
             "url": "Lv966azdfyw",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "347633"
+            "views": "347646"
         },
         {
             "url": "JkHaIFB3hxM",
@@ -36,7 +36,7 @@
             "url": "w6pCMSnfFh0",
             "creator": "KohlPowered",
             "channelID": "UC6DSlqCZ_p9Hid6ZX1u665g",
-            "views": "95387"
+            "views": "95389"
         },
         {
             "url": "VvBkUNQLnYw",
